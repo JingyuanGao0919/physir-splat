@@ -10,6 +10,7 @@ The paper describes two coupled components:
 
 - **PhysIR-Splat**: a thermal Gaussian rendering framework based on passband Planck radiance, environmental reflection, atmospheric transmittance, and monotonic radiometric response.
 - **VGGT-IR**: a Transformer-based thermal infrared initializer that regresses camera poses, depth, and point maps from multi-view TIR input with optional RGB.
+  [VGGT-IR code and weights](https://github.com/JingyuanGao0919/VGGT-IR)
 
 This release focuses on per-scene reconstruction from display-encoded images using supplied COLMAP cameras and point clouds.
 
